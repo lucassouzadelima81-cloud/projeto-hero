@@ -1,0 +1,51 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+     font-family: "Lexend", sans-serif; 
+}
+.header-section {
+    height: 100vh;
+    background-image: url(../img/banner.svg);
+    background-repeat: no-repeat;
+    background-size: cover;
+
+    & header {
+        display: flex;
+        justify-content: space-between;
+        padding: 16px 92px;
+        align-items: center;
+        
+        & nav {
+            display: flex;
+            gap: 40px;
+
+            & a {
+                color: #efefef;
+                font-size: 18px;
+            }
+        }
+
+        .btns {
+            display: flex;
+            gap: 16px;
+
+            & a{
+                padding: 11px 16px;
+                border-radius: 8px;
+                background-color: blue;
+                color: #ffffff;
+            }
+
+            & a:last-child{
+                background-color:transparent;
+                border: 3px solid #ffffff;
+            }
+        }
+    }
+    & #hero {
+        margin-top: 114px;
+        margin-left: 95px;
+        color: #ffffff;
+    }
+}
